@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: black;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 2rem;
+    background-color: red;
+    color: white;
+}
+
+.logo{
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: yellow;
+}
+
+nav{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+h1{
+    margin-bottom: 1rem;
+    text-align: center;
+    color: red;
+    font-size: 2.5rem;
+}
+
+main p{
+    margin-bottom: 1.8rem;
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+
+
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero img{
+    min-width: 300px;
+    width: 500px;
+    height: auto;
+    border-radius: 12px;
+    margin-left: 1rem ;
+    margin-right: 1rem;
+}
+
+.hero-text{
+    flex: 1;
+    min-width: 300px;
+}
+
+.hero-text h2{
+    color: red;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.hero-text p{
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    color: gray;
+    font-style: italic;
+}
+.hero-text ul{
+    margin-left: 2rem;
+    margin-bottom: 1.1rem;
+}
+
+.hero-text li{
+    margin-bottom: 0.5rem;
+}
+
+.produtos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-left: 1.5rem;
+    margin-right: 1.5rem;
+}
+
+.card{
+    flex: 1;
+    min-width: 250px;
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+    transition: transform 0.3s;
+    background: rgb(194, 59, 34);
+    margin-bottom: 1.6rem;
+}
+
+.card img{
+    width: 150px;
+    height: 150px;
+    margin-bottom: 1rem;
+    border-radius: 50%;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card h1{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.card p{
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+}
+
+.yellow {
+    background-color: rgb(143, 143, 10);
+}
+
+.black {
+    background-color: rgb(41, 27, 27);
+}
+
+.pink{
+    background-color: rgb(217, 134, 203);
+}
+
+.green{
+    background-color: rgb(67, 131, 67);
+}
+
+.brown{
+    background-color: brown;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+@media (max-width: 370px) {
+    nav a {
+        font-size: 0.75rem;
+    }
+}
